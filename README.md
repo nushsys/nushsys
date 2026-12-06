@@ -1,5 +1,5 @@
 <h3 align="center">
-  <i>ml engineer • aiml researcher • web developer</i>
+  <i>nush.sys</i>
 </h3>
 
 <h3 align="center">
