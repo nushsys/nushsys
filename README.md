@@ -6,7 +6,7 @@
   / &nbsp; <a href="https://anushkadas-coder.github.io/">portfolio</a> &nbsp;
   / &nbsp; <a href="https://linkedin.com/in/anushka-das-467437316">linkedin</a> &nbsp;
   / &nbsp; <a href="mailto:anushkadas05das@gmail.com">email</a> &nbsp;
-  / &nbsp; <a href="https://twitter.com/anushkasys">x</a> &nbsp; / 
+  / &nbsp; <a href="https://twitter.com/nushsys">x</a> &nbsp; / 
 </h3>
 
 <p align="center">
