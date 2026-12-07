@@ -13,7 +13,7 @@
   <img src="https://i.pinimg.com/originals/d9/79/81/d97981d78cffba4e6cce4ffb768f24a7.gif" width="400px" alt="Coding character" />
 </p>
 
-<img src="https://api.iconify.design/pixelarticons/chevron-right.svg?color=%232EC866" width="16" align="center"> *i'm a **software** and* **ml engineer** *building intelligent systems and full-stack ai applications that solve real-world problems. with hands-on experience in web dev, i'm an **Amazon ml summer school (mlss)'26** scholar, selected for **Stanford's code in place'26**, a 3-time hackathon winner and the author of **2 research papers** in applied ai/ml. i'm an active member of* **Google's women techmakers** *and* **IEEE robotics and automation society on ml** *and* **NVIDIA developer community.**<br>
+*i'm a **software** and* **ml engineer** *building intelligent systems and full-stack ai applications that solve real-world problems. with hands-on experience in web dev, i'm an **Amazon ml summer school (mlss)'26** scholar, selected for **Stanford's code in place'26**, a 3-time hackathon winner and the author of **2 research papers** in applied ai/ml. i'm an active member of* **Google's women techmakers** *and* **IEEE robotics and automation society on ml** *and* **NVIDIA developer community.**<br>
 
 - **where i've been building & growing:** <br>
 <img src="https://api.iconify.design/pixelarticons/chevron-right.svg?color=%232EC866" width="16" align="center"> **founding engineer** *at [SF-based startup](#) (aug 2026 – present)*
@@ -33,7 +33,7 @@
 <img src="https://api.iconify.design/pixelarticons/chevron-right.svg?color=%232EC866" width="16" align="center"> ***architectural paradigms for sovereign ai: mitigating api fragility through quantized low-rank adaptation and 1.58-bit ternary models*** *| officially lived on SSRN* | **[read paper <img src="https://api.iconify.design/pixelarticons/external-link.svg?color=%232EC866" width="16" align="center">](https://nushsys.github.io/Architectural_Paradigms_for_Sovereign_AI__Mitigating_API_Fragility_through_Quantized_Low_Rank_Adaptation_and_1_58_bit_Ternary_Models.pdf)**<br>
 <img src="https://api.iconify.design/pixelarticons/chevron-right.svg?color=%232EC866" width="16" align="center"> ***isolating synthetic fingerprints: a frequency-domain approach to robust deepfake detection using 2d fft and lightweight cnns*** | **[read paper <img src="https://api.iconify.design/pixelarticons/external-link.svg?color=%232EC866" width="16" align="center">](https://nushsys.github.io/Deepfake_FFT_Submission.pdf)**
 
-<img src="https://api.iconify.design/pixelarticons/chevron-right.svg?color=%232EC866" width="16" align="center"> *when i'm not coding, you'll probably find me drawing, winning debates, reading manga, or solving puzzles every once in a while. i'm a living proof that a human can function with black coffee as their primary blood type. my interests naturally gravitate toward anything that adds to the growing body of human knowledge.*<br><br/>
+*when i'm not coding, you'll probably find me drawing, winning debates, reading manga, or solving puzzles every once in a while. i'm a living proof that a human can function with black coffee as their primary blood type. my interests naturally gravitate toward anything that adds to the growing body of human knowledge.*<br><br/>
 <h4 align="center">
   <i>sayonara!🌸</i>
 </h4>
