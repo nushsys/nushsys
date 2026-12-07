@@ -1,5 +1,5 @@
 <h3 align="center">
-  <i>nush.sys ✿</i>
+  <i>nush.sys</i>
 </h3>
 
 <h3 align="center">
