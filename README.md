@@ -33,7 +33,7 @@
 <img src="https://api.iconify.design/pixelarticons/chevron-right.svg?color=%232EC866" width="16" align="center"> ***architectural paradigms for sovereign ai: mitigating api fragility through quantized low-rank adaptation and 1.58-bit ternary models*** *| officially lived on SSRN* | **[read paper <img src="https://api.iconify.design/pixelarticons/external-link.svg?color=%232EC866" width="16" align="center">](https://nushsys.github.io/Architectural_Paradigms_for_Sovereign_AI__Mitigating_API_Fragility_through_Quantized_Low_Rank_Adaptation_and_1_58_bit_Ternary_Models.pdf)**<br>
 <img src="https://api.iconify.design/pixelarticons/chevron-right.svg?color=%232EC866" width="16" align="center"> ***isolating synthetic fingerprints: a frequency-domain approach to robust deepfake detection using 2d fft and lightweight cnns*** | **[read paper <img src="https://api.iconify.design/pixelarticons/external-link.svg?color=%232EC866" width="16" align="center">](https://nushsys.github.io/Deepfake_FFT_Submission.pdf)**
 
-*when i'm not coding, you'll probably find me drawing, winning debates, reading manga, or solving puzzles every once in a while. i'm a living proof that a human can function with black coffee as their primary blood type. my interests naturally gravitate toward anything that adds to the growing body of human knowledge.*<br><br/>
+*when i'm not coding, you'll probably find me drawing, winning debates, reading manga, or solving puzzles. i'm living proof that a human can function with black coffee as their primary blood type. i'm drawn to anything that expands human knowledge.*<br><br/>
 <h4 align="center">
   <i>sayonara!🌸</i>
 </h4>
