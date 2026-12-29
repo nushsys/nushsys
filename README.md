@@ -1,4 +1,6 @@
-<h2 align="center"><img src="https://media.tenor.com/fTaJKvvsAboAAAAi/cinnamoroll-sanrio.gif" width="105" align="center"> </h2>
+<h3 align="center">
+  <i>nush.sys</i>
+</h3>
 
 <h3 align="center">
   / &nbsp; <a href="https://nushsys.github.io/">portfolio</a> &nbsp;
